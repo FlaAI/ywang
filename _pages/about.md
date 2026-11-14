@@ -28,11 +28,11 @@ I would always be open to discussions and potential collaborations. Please feel 
 
 # 🔥 News
 - *2026.11*: PhyAVBench is awarded as an Outstanding Paper in ACMMM'26! Congratulations to Prof. Liu, Tianxin, and Wentao 🥳
-- *2026.09*: One paper weaponizing LLM agents for DDoS attacks against AI infrastructure is accepted by NDSS'27. Congratulations to Zi 🎉
+- *2026.09*: One paper weaponizing LLM agents for DDoS attacks against AI infrastructure accepted by NDSS'27. Congratulations to Zi 🎉
 - *2026.08*: Reported for duty at CUHK! Let's write the new story together ⭐
 - *2026.07*: Graduated from HKUST(GZ)~ My sincere thanks to everyone for all the help and support, especially to my respected supervisor, Prof. Liu. Will always miss the precious two years 😭
-- *2026.07*: One paper benchmarking text-to-audio-video is accepted by ACMMM'26 as Oral. Congratulations to Prof. Liu, Tianxin, and Wentao 🎉
-- *2026.05*: One paper on universal jailbreak of audio language models is accepted by ICML'26. Many thanks to Prof. Liu, Prof. Wu, Yu, and Zi 🎉
+- *2026.07*: One paper benchmarking text-to-audio-video accepted by ACMMM'26 as Oral. Congratulations to Prof. Liu, Tianxin, and Wentao 🎉
+- *2026.05*: One paper on universal jailbreak of audio language models accepted by ICML'26. Many thanks to Prof. Liu, Prof. Wu, Yu, and Zi 🎉
 - *2026.03*: Been awarded the Lizhi Innovative Talent Scholarship! My great thanks to HKUST(GZ) Info Hub, Lizhi Group, and Prof. Liu 🙌
 
 # 📝 Publications 
