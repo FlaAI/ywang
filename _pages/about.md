@@ -174,5 +174,23 @@ In *27th European Conference on Artificial Intelligence*, 2024.
 
 - Journal Reviewer:
   - IEEE Transactions on Knowledge and Data Engineering (TKDE)
-  - Neural Networks (NN)
+  - Neural Networks
   - Applied Soft Computing Journal (ASOC)
+
+<footer class="copyright-footer">
+  &copy; 2026 Yanyun Wang. Last updated: Dec. 7, 2026.
+</footer>
+
+<style>
+  .copyright-footer {
+    position: fixed;
+    bottom: 12px;       /* 距離底部 12px */
+    right: 16px;        /* 距離右側 16px */
+    font-size: 12px;    /* 字體大小 */
+    color: #666666;     /* 字體顏色（深灰） */
+    background-color: rgba(255, 255, 255, 0.8); /* 半透明白底，避免重疊時看不清楚 */
+    padding: 4px 8px;
+    border-radius: 4px;
+    z-index: 9999;      /* 確保浮在最上層 */
+  }
+</style>
