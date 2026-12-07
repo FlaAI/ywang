@@ -142,7 +142,7 @@ In *27th European Conference on Artificial Intelligence*, 2024.
 - <img src="images/Icon_PingAn.png" width="69" height="23"/> *2021.08 - 2021.11*, NLP Algorithm Intern, [Ping An Technology](https://tech.pingan.com/), Shanghai.
 - <img src="images/Icon_Dareway.png" width="57" height="19"/> *2020.07 - 2020.08*, Software Development Intern, [Dareway Intelligent Technology](https://www.dareway.cn/#/), Jinan.
 
-# 🎖️ Honors and Awards
+# 🎖️ Awards
 - *2026*, Outstanding Paper Award, 34th ACM International Conference on Multimedia.
 - *2026*, Postgraduate Studentship Award (48 months), The Chinese University of Hong Kong.
 - *2026*, Lizhi Innovative Talent Scholarship, The Hong Kong University of Science and Technology (Guangzhou) & Lizhi Group.
