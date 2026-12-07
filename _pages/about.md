@@ -175,3 +175,4 @@ In *27th European Conference on Artificial Intelligence*, 2024.
 - Journal Reviewer:
   - IEEE Transactions on Knowledge and Data Engineering (TKDE)
   - Neural Networks (NN)
+  - Applied Soft Computing Journal (ASOC)
