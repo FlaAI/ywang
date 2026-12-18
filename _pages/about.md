@@ -25,7 +25,7 @@ My research interests include AI Security and Multimodal Large Language Models. 
 
 
 # 🔥 News
-- *2026.12*: Received First-Class Award at 16th Guangdong-Hong Kong-Macao Conference on Image and Graphics! My great thanks to Prof. Liu 🙌
+- *2026.12*: Received First-Class Award at 16th Guangdong-Hong Kong-Macao Conference on Image and Graphics! Many thanks to Prof. Liu 🙌
 - *2026.11*: PhyAVBench is awarded as an Outstanding Paper in ACMMM'26! Congratulations to Prof. Liu, Tianxin, and Wentao 🥳
 - *2026.09*: One paper weaponizing LLM agents for DDoS attacks against AI infrastructure accepted by NDSS'27. Congratulations to Zi 🎉
 - *2026.08*: Reported for duty at CUHK! Let's write the new story together ⭐
