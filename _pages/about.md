@@ -21,19 +21,17 @@ redirect_from:
 
 I am currently a first-year PhD student in system engineering at [CUHK](https://www.cuhk.edu.hk/) under the supervision of [Prof. Xixin Wu](https://www1.se.cuhk.edu.hk/~wuxx/). Previously, I received an MPhil AI degree from [HKUST(GZ)](https://www.hkust-gz.edu.cn/), under the supervision of [Prof. Li Liu](https://liliu-avril.github.io/) and the co-supervision of [Prof. Yi R. (May) Fung](https://mayrfung.github.io/), plus an MSc CS degree from [HKU](https://www.hku.hk/). Between the two master's studies, I worked as an RA at [ASTAPLE](https://www.astaple.com/) of [PolyU](https://www.polyu.edu.hk/) with [Prof. Haibo Hu](https://haibohu.org/). I got my BEng degree in software engineering at [ECNU](https://english.ecnu.edu.cn/), where I began my research career under the supervision of [Prof. Dehui Du](https://scholar.google.com/citations?user=9WHLtvoAAAAJ&hl=en&oi=ao). It is also my great pleasure to work with close co-authors [Zi Liang](https://liangzid.github.io/research.html) (PolyU), [Ziyu Zhou](https://zhouziyu.com/) (HKUST), [Yu Huang](https://hardenyu21.github.io/) (CityU), [Yiming Huang](https://scholar.google.com/citations?user=WtpUKDcAAAAJ&hl=en) (HKUST), [Weilin Lin](https://linweiii.github.io/) (HKUST(GZ)), and [Nanjun Zhou](https://quantum-bitss.github.io/) (ZJU).
 
-My research interests include AI Security and Multimodal Large Language Models. Specifically, I used to study adversarial attacks and defenses across time series, vision, and speech. Together with close co-authors, I have also dabbled in model extraction, backdoor, data poisoning, agent security, etc. Recently, I have been interested in MLLM post-training and inference-time security, especially regarding safety alignment and modality gap under multimodal inputs. 
-
-I would always be open to discussions and potential collaborations. Please feel free to email me!
+My research interests include AI Security and Multimodal Large Language Models. Specifically, I used to study adversarial attacks and defenses across time series, vision, and speech. Together with close co-authors, I have also dabbled in model extraction, backdoor, data poisoning, agent security, etc. Recently, I have been interested in MLLM post-training and inference-time security, especially regarding safety alignment and modality gap under multimodal inputs. I would always be open to discussions and potential collaborations. Please feel free to email me!
 
 
 # 🔥 News
+- *2026.12*: Received First-Class Award at 16th Guangdong-Hong Kong-Macao Conference on Image and Graphics! My great thanks to Prof. Liu 🙌
 - *2026.11*: PhyAVBench is awarded as an Outstanding Paper in ACMMM'26! Congratulations to Prof. Liu, Tianxin, and Wentao 🥳
 - *2026.09*: One paper weaponizing LLM agents for DDoS attacks against AI infrastructure accepted by NDSS'27. Congratulations to Zi 🎉
 - *2026.08*: Reported for duty at CUHK! Let's write the new story together ⭐
 - *2026.07*: Graduated from HKUST(GZ)~ My sincere thanks to everyone for all the help and support, especially to my respected supervisor, Prof. Liu. Will always miss the precious two years 😭
 - *2026.07*: One paper benchmarking text-to-audio-video accepted by ACMMM'26 as Oral. Congratulations to Prof. Liu, Tianxin, and Wentao 🎉
 - *2026.05*: One paper on universal jailbreak of audio language models accepted by ICML'26. Many thanks to Prof. Liu, Prof. Wu, Yu, and Zi 🎉
-- *2026.03*: Been awarded the Lizhi Innovative Talent Scholarship! My great thanks to HKUST(GZ) Info Hub, Lizhi Group, and Prof. Liu 🙌
 
 # 📝 Publications 
 
@@ -143,11 +141,12 @@ In *27th European Conference on Artificial Intelligence*, 2024.
 - <img src="images/Icon_Dareway.png" width="57" height="19"/> *2020.07 - 2020.08*, Software Development Intern, [Dareway Intelligent Technology](https://www.dareway.cn/#/), Jinan.
 
 # 🎖️ Awards
+- *2026*, First-Class Award, The 16th Guangdong-Hong Kong-Macao Conference on Image and Graphics.
 - *2026*, Outstanding Paper Award, 34th ACM International Conference on Multimedia.
-- *2026*, Postgraduate Studentship Award (48 months), The Chinese University of Hong Kong.
+- *2026*, Postgraduate Studentship Award (for 4 years), The Chinese University of Hong Kong.
 - *2026*, Lizhi Innovative Talent Scholarship, The Hong Kong University of Science and Technology (Guangzhou) & Lizhi Group.
 - *2025*, Second-Class Award, The 15th Guangdong-Hong Kong-Macao Conference on Image and Graphics.
-- *2024*, Postgraduate Studentship Award (24 months), The Hong Kong University of Science and Technology (Guangzhou).
+- *2024*, Postgraduate Studentship Award (for 2 years), The Hong Kong University of Science and Technology (Guangzhou).
 - *2022*, Excellent Graduate Award, East China Normal University.
 - *2022*, Excellent Bachelor's Degree Thesis Award, Software Engineering Institute, East China Normal University.
 - *2021*, People’s Choice Award, School of Computing Summer Workshop, National University of Singapore.
@@ -178,7 +177,7 @@ In *27th European Conference on Artificial Intelligence*, 2024.
   - Applied Soft Computing Journal (ASOC)
 
 <footer class="bottom-copyright">
-  &copy; 2026 Yanyun Wang. Last updated: Dec. 7, 2026.
+  &copy; 2026 Yanyun Wang. Last updated: Dec. 18, 2026.
 </footer>
 
 <style>
